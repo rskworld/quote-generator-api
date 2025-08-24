@@ -34,7 +34,7 @@ A powerful and flexible API for generating, searching, and managing inspirationa
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/quote-generator-api.git
+   git clone https://github.com/rskworld/quote-generator-api.git
    ```
 
 2. Place the files in your web server's root directory
@@ -92,3 +92,4 @@ Contributions are welcome! Please read our [contribution guidelines](CONTRIBUTIN
 ## 📄 Legal
 
  2025 RSK World. All rights reserved.
+
