@@ -1,0 +1,40 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "No act of kindness, no matter how small, is ever wasted.",
+            "author": "Aesop"
+        },
+        {
+            "id": 2,
+            "text": "Kindness is a language which the deaf can hear and the blind can see.",
+            "author": "Mark Twain"
+        },
+        {
+            "id": 3,
+            "text": "Be kind whenever possible. It is always possible.",
+            "author": "Dalai Lama"
+        },
+        {
+            "id": 4,
+            "text": "A single act of kindness throws out roots in all directions, and the roots spring up and make new trees.",
+            "author": "Amelia Earhart"
+        },
+        {
+            "id": 5,
+            "text": "Kindness is the sunshine in which virtue grows.",
+            "author": "Robert Green Ingersoll"
+        }
+    ]
+}

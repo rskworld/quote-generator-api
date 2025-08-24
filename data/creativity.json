@@ -1,0 +1,40 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "Creativity is intelligence having fun.",
+            "author": "Albert Einstein"
+        },
+        {
+            "id": 2,
+            "text": "Every artist was first an amateur.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 3,
+            "text": "You can't use up creativity. The more you use, the more you have.",
+            "author": "Maya Angelou"
+        },
+        {
+            "id": 4,
+            "text": "Creativity takes courage.",
+            "author": "Henri Matisse"
+        },
+        {
+            "id": 5,
+            "text": "The worst enemy to creativity is self-doubt.",
+            "author": "Sylvia Plath"
+        }
+    ]
+}

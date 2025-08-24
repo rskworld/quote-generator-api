@@ -1,0 +1,40 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "Live as if you were to die tomorrow. Learn as if you were to live forever.",
+            "author": "Mahatma Gandhi"
+        },
+        {
+            "id": 2,
+            "text": "The beautiful thing about learning is that no one can take it away from you.",
+            "author": "B.B. King"
+        },
+        {
+            "id": 3,
+            "text": "Learning never exhausts the mind.",
+            "author": "Leonardo da Vinci"
+        },
+        {
+            "id": 4,
+            "text": "The more that you read, the more things you will know. The more that you learn, the more places you'll go.",
+            "author": "Dr. Seuss"
+        },
+        {
+            "id": 5,
+            "text": "Education is the kindling of a flame, not the filling of a vessel.",
+            "author": "Socrates"
+        }
+    ]
+}

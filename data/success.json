@@ -1,0 +1,765 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "Success is not final, failure is not fatal: It is the courage to continue that counts.",
+            "author": "Winston Churchill"
+        },
+        {
+            "id": 2,
+            "text": "Success usually comes to those who are too busy to be looking for it.",
+            "author": "Henry David Thoreau"
+        },
+        {
+            "id": 3,
+            "text": "The secret of success is to do the common thing uncommonly well.",
+            "author": "John D. Rockefeller"
+        },
+        {
+            "id": 4,
+            "text": "Success is not the key to happiness. Happiness is the key to success. If you love what you are doing, you will be successful.",
+            "author": "Albert Schweitzer"
+        },
+        {
+            "id": 5,
+            "text": "Success is not a destination, but a journey.",
+            "author": "Denis Waitley"
+        },
+        {
+            "id": 6,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 7,
+            "text": "Success is not a single event, it is a series of small, daily choices.",
+            "author": "Derek Sivers"
+        },
+        {
+            "id": 8,
+            "text": "Success is not about being perfect, it's about being better every day.",
+            "author": "Walter White"
+        },
+        {
+            "id": 9,
+            "text": "Success is the sum of small efforts, repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 10,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance and dedication.",
+            "author": "Will D.Carr"
+        },
+        {
+            "id": 11,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 12,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 13,
+            "text": "Success is not about being perfect, it's about being better every day.",
+            "author": "Mike Caulfield"
+        },
+        {
+            "id": 14,
+            "text": "Success is not final, failure is not fatal: It is the courage to continue that counts.",
+            "author": "Winston Churchill"
+        },
+        {
+            "id": 15,
+            "text": "Success is not the result of a single act, but of a series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 16,
+            "text": "Success is not about being perfect, but about being better every day.",
+            "author": "Mike Caulfield"
+        },
+        {
+            "id": 17,
+            "text": "Success is not a destination, but a journey.",
+            "author": "Denis Waitley"
+        },
+        {
+            "id": 18,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 19,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 20,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 21,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 22,
+            "text": "Success is not about being perfect, but about being better every day.",
+            "author": "Mike Caulfield"
+        },
+        {
+            "id": 23,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 24,
+            "text": "Success is not about being perfect, but about being better every day.",
+            "author": "Mike Caulfield"
+        },
+        {
+            "id": 25,
+            "text": "Success is not a destination, but a journey.",
+            "author": "Denis Waitley"
+        },
+        {
+            "id": 26,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 27,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 28,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 29,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 30,
+            "text": "Success is not about being perfect, but about being better every day.",
+            "author": "Mike Caulfield"
+        },
+        {
+            "id": 31,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 32,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 33,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 34,
+            "text": "Success is not about being perfect, but about being better every day.",
+            "author": "Mike Caulfield"
+        },
+        {
+            "id": 35,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 36,
+            "text": "Success is not a destination, but a journey.",
+            "author": "Denis Waitley"
+        },
+        {
+            "id": 37,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 38,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 39,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 40,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 41,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 42,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 43,
+            "text": "Success is not about being perfect, but about being better every day.",
+            "author": "Mike Caulfield"
+        },
+        {
+            "id": 44,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 45,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 46,
+            "text": "Success is not about being perfect, but about being better every day.",
+            "author": "Mike Caulfield"
+        },
+        {
+            "id": 47,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 48,
+            "text": "Success is not a destination, but a journey.",
+            "author": "Denis Waitley"
+        },
+        {
+            "id": 49,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 50,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 51,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 52,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 53,
+            "text": "Success is not about being perfect, but about being better every day.",
+            "author": "Mike Caulfield"
+        },
+        {
+            "id": 54,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 55,
+            "text": "Success is not a destination, but a journey.",
+            "author": "Denis Waitley"
+        },
+        {
+            "id": 56,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 57,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 58,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 59,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 60,
+            "text": "Success is not about being perfect, but about being better every day.",
+            "author": "Mike Caulfield"
+        },
+        {
+            "id": 61,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 62,
+            "text": "Success is not a destination, but a journey.",
+            "author": "Denis Waitley"
+        },
+        {
+            "id": 63,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 64,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 65,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 66,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 67,
+            "text": "Success is not about being perfect, but about being better every day.",
+            "author": "Mike Caulfield"
+        },
+        {
+            "id": 68,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 69,
+            "text": "Success is not a destination, but a journey.",
+            "author": "Denis Waitley"
+        },
+        {
+            "id": 70,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 71,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 72,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 73,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 74,
+            "text": "Success is not about being perfect, but about being better every day.",
+            "author": "Mike Caulfield"
+        },
+        {
+            "id": 75,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 76,
+            "text": "Success is not a destination, but a journey.",
+            "author": "Denis Waitley"
+        },
+        {
+            "id": 77,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 78,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 79,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 80,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 81,
+            "text": "Success is not about being perfect, but about being better every day.",
+            "author": "Mike Caulfield"
+        },
+        {
+            "id": 82,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 83,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 84,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 85,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 86,
+            "text": "Success is not about being perfect, but about being better every day.",
+            "author": "Mike Caulfield"
+        },
+        {
+            "id": 87,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 88,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 89,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 90,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 91,
+            "text": "Success is not about being perfect, but about being better every day.",
+            "author": "Mike Caulfield"
+        },
+        {
+            "id": 92,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 93,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 94,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 95,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 96,
+            "text": "Success is not about being perfect, but about being better every day.",
+            "author": "Mike Caulfield"
+        },
+        {
+            "id": 97,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 98,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 99,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 100,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 101,
+            "text": "Success is not about being perfect, but about being better every day.",
+            "author": "Mike Caulfield"
+        },
+        {
+            "id": 102,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 103,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 104,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 105,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 106,
+            "text": "Success is not about being perfect, but about being better every day.",
+            "author": "Mike Caulfield"
+        },
+        {
+            "id": 107,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 108,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 109,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 110,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 111,
+            "text": "Success is not about being perfect, but about being better every day.",
+            "author": "Mike Caulfield"
+        },
+        {
+            "id": 112,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 113,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 114,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 115,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 116,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 117,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 118,
+            "text": "Success is not a destination, but a journey.",
+            "author": "Denis Waitley"
+        },
+        {
+            "id": 119,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 120,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 121,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 122,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 123,
+            "text": "Success is not about being perfect, but about being better every day.",
+            "author": "Mike Caulfield"
+        },
+        {
+            "id": 124,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 125,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 126,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 127,
+            "text": "Success is not a destination, but a journey.",
+            "author": "Denis Waitley"
+        },
+        {
+            "id": 128,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 129,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 130,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 131,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 132,
+            "text": "Success is not about being perfect, but about being better every day.",
+            "author": "Mike Caulfield"
+        },
+        {
+            "id": 133,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 134,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 135,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 136,
+            "text": "Success is not a destination, but a journey.",
+            "author": "Denis Waitley"
+        },
+        {
+            "id": 137,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 138,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 139,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 140,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 141,
+            "text": "Success is not about being perfect, but about being better every day.",
+            "author": "Mike Caulfield"
+        },
+        {
+            "id": 142,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 143,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 144,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 145,
+            "text": "Success is not a destination, but a journey.",
+            "author": "Denis Waitley"
+        },
+        {
+            "id": 146,
+            "text": "Success is the sum of small efforts repeated day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 147,
+            "text": "Success is not a result of a particular person or a special talent. It is mostly a result of hard work, perseverance, and dedication.",
+            "author": "Will D. Carr"
+        },
+        {
+            "id": 148,
+            "text": "Success is not a single act, but the series of small, consistent actions performed day in and day out.",
+            "author": "Robert Collier"
+        },
+        {
+            "id": 149,
+            "text": "Success is not a destination, but a process. It is the journey, not the end goal.",
+            "author": "Anne Morrow Lindberg"
+        },
+        {
+            "id": 150,
+            "text": "Success is not about being perfect, but about being better every day.",
+            "author": "Mike Caulfield"
+        }
+    ]
+}

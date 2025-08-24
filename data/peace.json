@@ -1,0 +1,40 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "Peace begins with a smile.",
+            "author": "Mother Teresa"
+        },
+        {
+            "id": 2,
+            "text": "If you want to make peace with your enemy, you have to work with your enemy. Then he becomes your partner.",
+            "author": "Nelson Mandela"
+        },
+        {
+            "id": 3,
+            "text": "Peace is not absence of conflict, it is the ability to handle conflict by peaceful means.",
+            "author": "Ronald Reagan"
+        },
+        {
+            "id": 4,
+            "text": "An eye for an eye only ends up making the whole world blind.",
+            "author": "Mahatma Gandhi"
+        },
+        {
+            "id": 5,
+            "text": "If we have no peace, it is because we have forgotten that we belong to each other.",
+            "author": "Mother Teresa"
+        }
+    ]
+}

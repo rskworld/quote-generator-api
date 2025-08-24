@@ -1,0 +1,40 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "Hope is being able to see that there is light despite all of the darkness.",
+            "author": "Desmond Tutu"
+        },
+        {
+            "id": 2,
+            "text": "We must accept finite disappointment, but never lose infinite hope.",
+            "author": "Martin Luther King Jr."
+        },
+        {
+            "id": 3,
+            "text": "Hope is the thing with feathers that perches in the soul and sings the tune without the words and never stops at all.",
+            "author": "Emily Dickinson"
+        },
+        {
+            "id": 4,
+            "text": "Where there's hope, there's life. It fills us with fresh courage and makes us strong again.",
+            "author": "Anne Frank"
+        },
+        {
+            "id": 5,
+            "text": "Hope is important because it can make the present moment less difficult to bear. If we believe that tomorrow will be better, we can bear a hardship today.",
+            "author": "Thich Nhat Hanh"
+        }
+    ]
+}

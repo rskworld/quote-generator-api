@@ -1,0 +1,40 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "Happiness is not something ready made. It comes from your own actions.",
+            "author": "Dalai Lama"
+        },
+        {
+            "id": 2,
+            "text": "The purpose of our lives is to be happy.",
+            "author": "Dalai Lama"
+        },
+        {
+            "id": 3,
+            "text": "Happiness depends upon ourselves.",
+            "author": "Aristotle"
+        },
+        {
+            "id": 4,
+            "text": "The secret of being happy is accepting where you are in life and making the most out of every day.",
+            "author": "Unknown"
+        },
+        {
+            "id": 5,
+            "text": "Happiness is when what you think, what you say, and what you do are in harmony.",
+            "author": "Mahatma Gandhi"
+        }
+    ]
+}

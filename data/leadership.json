@@ -1,0 +1,35 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "Innovation distinguishes between a leader and a follower.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 2,
+            "text": "The greatest leader is not necessarily the one who does the greatest things. He is the one that gets the people to do the greatest things.",
+            "author": "Ronald Reagan"
+        },
+        {
+            "id": 3,
+            "text": "A leader is one who knows the way, goes the way, and shows the way.",
+            "author": "John C. Maxwell"
+        },
+        {
+            "id": 4,
+            "text": "Leadership is the capacity to translate vision into reality.",
+            "author": "Warren Bennis"
+        }
+    ]
+}

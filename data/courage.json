@@ -1,0 +1,40 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "Courage is not the absence of fear, but rather the assessment that something else is more important than fear.",
+            "author": "Franklin D. Roosevelt"
+        },
+        {
+            "id": 2,
+            "text": "Courage is what it takes to stand up and speak; courage is also what it takes to sit down and listen.",
+            "author": "Winston Churchill"
+        },
+        {
+            "id": 3,
+            "text": "It takes courage to grow up and become who you really are.",
+            "author": "E.E. Cummings"
+        },
+        {
+            "id": 4,
+            "text": "Courage is the most important of all the virtues because without courage, you can't practice any other virtue consistently.",
+            "author": "Maya Angelou"
+        },
+        {
+            "id": 5,
+            "text": "Success is not final, failure is not fatal: It is the courage to continue that counts.",
+            "author": "Winston Churchill"
+        }
+    ]
+}

@@ -1,0 +1,40 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "The oak fought the wind and was broken, the willow bent when it must and survived.",
+            "author": "Robert Jordan"
+        },
+        {
+            "id": 2,
+            "text": "It's not the strongest of the species that survive, nor the most intelligent, but the one most responsive to change.",
+            "author": "Charles Darwin"
+        },
+        {
+            "id": 3,
+            "text": "The human capacity for burden is like bamboo\u2014far more flexible than you'd ever believe at first glance.",
+            "author": "Jodi Picoult"
+        },
+        {
+            "id": 4,
+            "text": "Resilience is knowing that you are the only one that has the power and the responsibility to pick yourself up.",
+            "author": "Mary Holloway"
+        },
+        {
+            "id": 5,
+            "text": "The greatest glory in living lies not in never falling, but in rising every time we fall.",
+            "author": "Nelson Mandela"
+        }
+    ]
+}

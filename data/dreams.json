@@ -1,0 +1,40 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 2,
+            "text": "All our dreams can come true, if we have the courage to pursue them.",
+            "author": "Walt Disney"
+        },
+        {
+            "id": 3,
+            "text": "Dream as if you'll live forever, live as if you'll die today.",
+            "author": "James Dean"
+        },
+        {
+            "id": 4,
+            "text": "The biggest adventure you can take is to live the life of your dreams.",
+            "author": "Oprah Winfrey"
+        },
+        {
+            "id": 5,
+            "text": "Dreams are the seeds of change. Nothing ever grows without a seed, and nothing ever changes without a dream.",
+            "author": "Debby Boone"
+        }
+    ]
+}

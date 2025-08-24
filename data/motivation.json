@@ -1,0 +1,35 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "The only limit to our realization of tomorrow is our doubts of today.",
+            "author": "Franklin D. Roosevelt"
+        },
+        {
+            "id": 2,
+            "text": "The way to get started is to quit talking and begin doing.",
+            "author": "Walt Disney"
+        },
+        {
+            "id": 3,
+            "text": "The future depends on what you do today.",
+            "author": "Mahatma Gandhi"
+        },
+        {
+            "id": 4,
+            "text": "You are never too old to set another goal or to dream a new dream.",
+            "author": "C.S. Lewis"
+        }
+    ]
+}

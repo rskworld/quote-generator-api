@@ -1,0 +1,40 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "Growth is the only evidence of life.",
+            "author": "John Henry Newman"
+        },
+        {
+            "id": 2,
+            "text": "The only way that we can live is if we grow. The only way we can grow is if we change.",
+            "author": "C. JoyBell C."
+        },
+        {
+            "id": 3,
+            "text": "All growth depends upon activity. There is no development physically or intellectually without effort.",
+            "author": "Calvin Coolidge"
+        },
+        {
+            "id": 4,
+            "text": "Personal development is the belief that you are worth the effort, time, and energy needed to develop yourself.",
+            "author": "Denis Waitley"
+        },
+        {
+            "id": 5,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        }
+    ]
+}

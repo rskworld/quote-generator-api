@@ -1,0 +1,40 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "The present moment is the only time over which we have dominion.",
+            "author": "Thich Nhat Hanh"
+        },
+        {
+            "id": 2,
+            "text": "Mindfulness isn't difficult, we just need to remember to do it.",
+            "author": "Sharon Salzberg"
+        },
+        {
+            "id": 3,
+            "text": "The best way to capture moments is to pay attention. This is how we cultivate mindfulness.",
+            "author": "Jon Kabat-Zinn"
+        },
+        {
+            "id": 4,
+            "text": "Feelings come and go like clouds in a windy sky. Conscious breathing is my anchor.",
+            "author": "Thich Nhat Hanh"
+        },
+        {
+            "id": 5,
+            "text": "Mindfulness means being awake. It means knowing what you are doing.",
+            "author": "Jon Kabat-Zinn"
+        }
+    ]
+}

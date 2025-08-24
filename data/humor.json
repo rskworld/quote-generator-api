@@ -1,0 +1,40 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "I'm not lazy, I'm on energy saving mode.",
+            "author": "Unknown"
+        },
+        {
+            "id": 2,
+            "text": "I'm not arguing, I'm just explaining why I'm right.",
+            "author": "Unknown"
+        },
+        {
+            "id": 3,
+            "text": "I don't need a hair stylist, my pillow gives me a new hairstyle every morning.",
+            "author": "Unknown"
+        },
+        {
+            "id": 4,
+            "text": "I'm not short, I'm concentrated awesome!",
+            "author": "Unknown"
+        },
+        {
+            "id": 5,
+            "text": "I'm not saying I'm Batman, I'm just saying no one has ever seen me and Batman in the same room together.",
+            "author": "Unknown"
+        }
+    ]
+}

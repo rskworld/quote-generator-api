@@ -1,0 +1,40 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "Change is the only constant in life.",
+            "author": "Heraclitus"
+        },
+        {
+            "id": 2,
+            "text": "The secret of change is to focus all of your energy, not on fighting the old, but on building the new.",
+            "author": "Socrates"
+        },
+        {
+            "id": 3,
+            "text": "If you don't like something, change it. If you can't change it, change your attitude.",
+            "author": "Maya Angelou"
+        },
+        {
+            "id": 4,
+            "text": "Change your life today. Don't gamble on the future, act now, without delay.",
+            "author": "Simone de Beauvoir"
+        },
+        {
+            "id": 5,
+            "text": "Progress is impossible without change, and those who cannot change their minds cannot change anything.",
+            "author": "George Bernard Shaw"
+        }
+    ]
+}

@@ -1,0 +1,40 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "Gratitude turns what we have into enough, and more. It turns denial into acceptance, chaos into order, confusion into clarity.",
+            "author": "Melody Beattie"
+        },
+        {
+            "id": 2,
+            "text": "The roots of all goodness lie in the soil of appreciation for goodness.",
+            "author": "Dalai Lama"
+        },
+        {
+            "id": 3,
+            "text": "Gratitude is the healthiest of all human emotions. The more you express gratitude for what you have, the more likely you will have even more to express gratitude for.",
+            "author": "Zig Ziglar"
+        },
+        {
+            "id": 4,
+            "text": "Gratitude makes sense of our past, brings peace for today, and creates a vision for tomorrow.",
+            "author": "Melody Beattie"
+        },
+        {
+            "id": 5,
+            "text": "When I started counting my blessings, my whole life turned around.",
+            "author": "Willie Nelson"
+        }
+    ]
+}

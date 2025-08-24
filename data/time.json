@@ -1,0 +1,40 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "Time is what we want most, but what we use worst.",
+            "author": "William Penn"
+        },
+        {
+            "id": 2,
+            "text": "The two most powerful warriors are patience and time.",
+            "author": "Leo Tolstoy"
+        },
+        {
+            "id": 3,
+            "text": "Time you enjoy wasting is not wasted time.",
+            "author": "Marthe Troly-Curtin"
+        },
+        {
+            "id": 4,
+            "text": "The key is in not spending time, but in investing it.",
+            "author": "Stephen R. Covey"
+        },
+        {
+            "id": 5,
+            "text": "Time is the most valuable thing a man can spend.",
+            "author": "Theophrastus"
+        }
+    ]
+}

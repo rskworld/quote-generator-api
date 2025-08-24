@@ -1,0 +1,40 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "In every walk with nature one receives far more than he seeks.",
+            "author": "John Muir"
+        },
+        {
+            "id": 2,
+            "text": "The clearest way into the Universe is through a forest wilderness.",
+            "author": "John Muir"
+        },
+        {
+            "id": 3,
+            "text": "Look deep into nature, and then you will understand everything better.",
+            "author": "Albert Einstein"
+        },
+        {
+            "id": 4,
+            "text": "The poetry of the earth is never dead.",
+            "author": "John Keats"
+        },
+        {
+            "id": 5,
+            "text": "Nature always wears the colors of the spirit.",
+            "author": "Ralph Waldo Emerson"
+        }
+    ]
+}

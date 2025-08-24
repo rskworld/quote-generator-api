@@ -1,0 +1,40 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "The only true wisdom is in knowing you know nothing.",
+            "author": "Socrates"
+        },
+        {
+            "id": 2,
+            "text": "The fool doth think he is wise, but the wise man knows himself to be a fool.",
+            "author": "William Shakespeare"
+        },
+        {
+            "id": 3,
+            "text": "The journey of a thousand miles begins with one step.",
+            "author": "Lao Tzu"
+        },
+        {
+            "id": 4,
+            "text": "Knowing yourself is the beginning of all wisdom.",
+            "author": "Aristotle"
+        },
+        {
+            "id": 5,
+            "text": "The only way to do great work is to love what you do.",
+            "author": "Steve Jobs"
+        }
+    ]
+}

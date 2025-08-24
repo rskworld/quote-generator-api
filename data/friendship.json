@@ -1,0 +1,40 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "A real friend is one who walks in when the rest of the world walks out.",
+            "author": "Walter Winchell"
+        },
+        {
+            "id": 2,
+            "text": "Friendship is born at that moment when one person says to another, 'What! You too? I thought I was the only one.'",
+            "author": "C.S. Lewis"
+        },
+        {
+            "id": 3,
+            "text": "A friend is someone who understands your past, believes in your future, and accepts you just the way you are.",
+            "author": "Unknown"
+        },
+        {
+            "id": 4,
+            "text": "Friendship is the only cement that will ever hold the world together.",
+            "author": "Woodrow Wilson"
+        },
+        {
+            "id": 5,
+            "text": "A single rose can be my garden... a single friend, my world.",
+            "author": "Leo Buscaglia"
+        }
+    ]
+}

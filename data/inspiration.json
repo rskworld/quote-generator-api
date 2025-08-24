@@ -1,0 +1,515 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "The only way to do great work is to love what you do.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 2,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 3,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 4,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 5,
+            "text": "Genius is one percent inspiration and ninety-nine percent perspiration.",
+            "author": "Thomas Edison"
+        },
+        {
+            "id": 6,
+            "text": "The only thing we have to fear is fear itself.",
+            "author": "Franklin D. Roosevelt"
+        },
+        {
+            "id": 7,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 8,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 9,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 10,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 11,
+            "text": "Genius is one percent inspiration and ninety-nine percent perspiration.",
+            "author": "Thomas Edison"
+        },
+        {
+            "id": 12,
+            "text": "The only thing we have to fear is fear itself.",
+            "author": "Franklin D. Roosevelt"
+        },
+        {
+            "id": 13,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 14,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 15,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 16,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 17,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 18,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 19,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 20,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 21,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 22,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 23,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 24,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 25,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 26,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 27,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 28,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 29,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 30,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 31,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 32,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 33,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 34,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 35,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 36,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 37,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 38,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 39,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 40,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 41,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 42,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 43,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 44,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 45,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 46,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 47,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 48,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 49,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 50,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 51,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 52,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 53,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 54,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 55,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 56,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 57,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 58,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 59,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 60,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 61,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 62,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 63,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 64,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 65,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 66,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 67,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 68,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 69,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 70,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 71,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 72,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 73,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 74,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 75,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 76,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 77,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 78,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 79,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 80,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 81,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 82,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 83,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 84,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 85,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 86,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 87,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 88,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 89,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 90,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 91,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 92,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 93,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 94,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 95,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 96,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        },
+        {
+            "id": 97,
+            "text": "The future belongs to those who believe in the beauty of their dreams.",
+            "author": "Eleanor Roosevelt"
+        },
+        {
+            "id": 98,
+            "text": "Your time is limited, don't waste it living someone else's life.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 99,
+            "text": "The only person you are destined to become is the person you decide to be.",
+            "author": "Ralph Waldo Emerson"
+        },
+        {
+            "id": 100,
+            "text": "The best way to predict the future is to create it.",
+            "author": "Abraham Lincoln"
+        }
+    ]
+}

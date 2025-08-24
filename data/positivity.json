@@ -1,0 +1,40 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "Keep your face always toward the sunshine\u2014and shadows will fall behind you.",
+            "author": "Walt Whitman"
+        },
+        {
+            "id": 2,
+            "text": "The only way to do great work is to love what you do.",
+            "author": "Steve Jobs"
+        },
+        {
+            "id": 3,
+            "text": "Positive thinking will let you do everything better than negative thinking will.",
+            "author": "Zig Ziglar"
+        },
+        {
+            "id": 4,
+            "text": "The more you praise and celebrate your life, the more there is in life to celebrate.",
+            "author": "Oprah Winfrey"
+        },
+        {
+            "id": 5,
+            "text": "Every day may not be good, but there is something good in every day.",
+            "author": "Alice Morse Earle"
+        }
+    ]
+}

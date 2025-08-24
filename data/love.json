@@ -1,0 +1,40 @@
+{
+    "_license": {
+        "copyright": "\u00a9 2025 RSK World. All rights reserved.",
+        "type": "Commercial",
+        "contact": {
+            "email": "help@rskworld.in",
+            "website": "https://rskworld.in",
+            "developer": "RSK World",
+            "location": "West Bengal, India"
+        },
+        "notice": "This data is licensed for use with the Quote Generator API only. Unauthorized distribution is prohibited."
+    },
+    "quotes": [
+        {
+            "id": 1,
+            "text": "Where there is love there is life.",
+            "author": "Mahatma Gandhi"
+        },
+        {
+            "id": 2,
+            "text": "The best thing to hold onto in life is each other.",
+            "author": "Audrey Hepburn"
+        },
+        {
+            "id": 3,
+            "text": "Love is composed of a single soul inhabiting two bodies.",
+            "author": "Aristotle"
+        },
+        {
+            "id": 4,
+            "text": "We are most alive when we're in love.",
+            "author": "John Updike"
+        },
+        {
+            "id": 5,
+            "text": "The giving of love is an education in itself.",
+            "author": "Eleanor Roosevelt"
+        }
+    ]
+}
